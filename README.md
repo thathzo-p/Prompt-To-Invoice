@@ -190,11 +190,3 @@ taskkill /PID <PID> /F
 ## 📝 License
 
 MIT
-
-## 🤝 Contributing
-
-Contributions welcome! Please open an issue or submit a pull request.
-
----
-
-**Made with ❤️ for US/Europe Market**
